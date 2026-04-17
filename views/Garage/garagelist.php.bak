@@ -1,6 +1,6 @@
 <script>
 function confirmSubmit() {
-  return confirm("Гараж будет удален. Подтвердите, пожалуйста.");
+  return confirm("Необходимо подтверждение операции удаления гаража.");
 }
 </script>
 <?php
